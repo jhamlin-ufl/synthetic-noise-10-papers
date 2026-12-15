@@ -84,7 +84,6 @@ def gallery(key):
         p = c.panel.replace('Suppl. ', '') + ', ' if len({q.panel for q in E}) > 1 and n < 40 else ''
         a.set_title(p + nice(c), fontsize=6.2 if nc >= 4 else 8, pad=1.5)
     fig.tight_layout(h_pad=.25, w_pad=.5)
-    if key == 'apl2014': fig.savefig(FIG / 'readme_figure.png', dpi=200, facecolor='white')          # shown in README.md
     save(fig, f'all_{key}')
 
 

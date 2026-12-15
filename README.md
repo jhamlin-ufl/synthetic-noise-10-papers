@@ -4,9 +4,9 @@ This repository holds the data and code behind the report *Synthetic noise from 
 
 In the ten papers, the noise on some of the curves presented as measured matches the output of `uniform()`, the random-number function of the plotting program Origin. With the files here, the matches, the fits and the plots in the report can be recomputed.
 
-![Noise of eleven published curves compared with Origin random numbers](report/figures/readme_figure.png)
+![The same noise in two papers and in the output of Origin](report/figures/readme_figure.png)
 
-*Example: Fig. 5 of Appl. Phys. Lett. 104, 052603 (2014), resistance versus temperature in fields from 0 to 10 T. Black dots: published points, after removal of the smooth trend. Red lines: the Origin random numbers found in that curve, scaled to fit. Each box shows the 45 points where the two agree best. The correlation over each whole curve is between 0.96 and 0.997 (Fig. 10 of the report).*
+*The same noise in two papers. Top: resistance values from the Source Data file of Nat. Commun. 11, 3291 (2020). Middle: 100 consecutive points of a microwave-loss curve in Fig. 2 of Phys. Rev. Applied 13, 024012 (2020), read from the published figure. Bottom: numbers 6954 to 7053 from Origin's random-number generator. Nothing has been subtracted or smoothed (Fig. 1 of the report).*
 
 ## Quick check without code
 
@@ -61,7 +61,7 @@ Two papers need a note:
 - **Appl. Phys. Lett. 104, 052603 (2014)** was read from the journal PDF. `page3` holds Figs. 3 and 4, and `page4` holds Fig. 5. Fig. 2 and the 11 T curve of Fig. 5 could not be read. The axis numbers of Fig. 5 are stored as shapes, so the tick positions were entered by hand in `code/figures/panels.py`.
 - **Nat. Commun. 11, 3291 (2020)** was read from both versions. `fig2`, `fig3` and `fig6` are Figs. 2, 3 and 7 of the journal, read from the arXiv files. `journal_p3`, `journal_p4` and `journal_p8` are pages of the journal PDF with Fig. 2, Figs. 3 and 4, and Fig. 7. The plotted temperatures of Fig. 7(c) contain the same random numbers as the deposited temperature column.
 
-To read curves from other figures, see [vextract](https://github.com/jhamlin-ufl/vextract/releases/tag/v1.1.0) and [arXiv:2210.10766](https://arxiv.org/abs/2210.10766).
+The method used to read curves from figures is described in [arXiv:2210.10766](https://arxiv.org/abs/2210.10766). Code for applying it to other figures is available in [vextract](https://github.com/jhamlin-ufl/vextract/releases/tag/v1.1.0).
 
 ## Running the code
 

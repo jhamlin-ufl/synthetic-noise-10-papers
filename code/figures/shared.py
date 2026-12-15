@@ -21,7 +21,9 @@ for q, v, k, t in ((ax[0], a, 'C0', f'Nature Communications 2020, Source Data fo
                    (ax[2], U[p - 1:p - 1 + W], 'C3', f"Output of Origin's random-number generator, numbers {p:,}–{p + W - 1:,}")):
     q.plot(n, v, 'o-', ms=3, lw=.7, color=k); q.set_title(t, loc='left', fontsize=9.5); q.margins(x=.01)
 ax[0].set_ylabel(r'$R/R_{7\,\mathrm{K}}$'); ax[1].set_ylabel('loss\n(plot units)'); ax[2].set_ylabel('value')
-ax[2].set_xlabel("position in Origin's random-number sequence"); fig.align_ylabels(); fig.tight_layout(h_pad=.6); save(fig, 'f0_cover')
+ax[2].set_xlabel("position in Origin's random-number sequence"); fig.align_ylabels(); fig.tight_layout(h_pad=.6)
+fig.savefig(FIG / 'readme_figure.png', dpi=200, facecolor='white')          # shown in README.md
+save(fig, 'f0_cover')
 
 # ---- deposited 2 T column against numbers 7346-7428
 a, u, n = col(8, 5, 87), U[7345:7428], np.arange(5, 88); lo, hi = -.0037, .0072
