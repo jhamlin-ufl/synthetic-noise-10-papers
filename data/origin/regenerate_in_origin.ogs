@@ -1,0 +1,2 @@
+// LabTalk, Script Window of a freshly started Origin. @ran=0 selects the random-number method of versions before 2016.
+@ran=0; newbook; wks.nrows=60000; col(1)=uniform(60000);

@@ -1,0 +1,53 @@
+folder,figure,source,file,sha256,curves_read,coordinates,raster_images_in_file
+2014_APL_104_052603,page3,https://doi.org/10.1063/1.4863980,"journal PDF, page 3",3b4e32905cae5308ea9f5ffe39ba19dcb446a7fc534f18da1b11dfd5253b7577,3,converted through PDF and SVG,10
+2014_APL_104_052603,page4,https://doi.org/10.1063/1.4863980,"journal PDF, page 4",3b4e32905cae5308ea9f5ffe39ba19dcb446a7fc534f18da1b11dfd5253b7577,21,converted through PDF and SVG,0
+2015_MST_26_035502,fig1,https://arxiv.org/e-print/1504.01936,fig1.eps,e25bd6671b90e9511980b7848182ae32de12e73bfc27ac2880f8fe9a80ba5e2e,0,converted through PDF and SVG,1
+2015_MST_26_035502,fig2,https://arxiv.org/e-print/1504.01936,fig2.eps,3d748de70f55b0323244a79cd38f10eadca37cd9099fbb4abcf0afe8c0ee1e37,1,from the EPS file,0
+2015_MST_26_035502,fig3,https://arxiv.org/e-print/1504.01936,fig3.eps,77e85d7ca4c2c08332c47fed57c32597c14c31f31933c8c8a0f9e7c9e50821a3,1,from the EPS file,1
+2015_MST_26_035502,fig4,https://arxiv.org/e-print/1504.01936,fig4.eps,85e68fd261b44c438239d663cffaff1f083d431a3638fdf3586a3e4ec89a3af2,5,from the EPS file,0
+2015_MST_26_035502,fig5,https://arxiv.org/e-print/1504.01936,fig5.eps,74280a76e319f5f600cd119bc1e228f6cb9f0101a5ad9e8a6117c5fdcf87ae11,8,from the EPS file,1
+2015_MST_26_035502,fig6,https://arxiv.org/e-print/1504.01936,fig6.eps,1b9fdf17b686b140a61f51472ef6da04f3a0d1fb3bff85b6a91a5ca1864f0364,3,from the EPS file,1
+2015_MST_26_035502,fig7,https://arxiv.org/e-print/1504.01936,fig7.eps,ab9a0da2fe38d3e7dc122543487e865ed03f7508f2632ff561d6c60b536226d1,22,from the EPS file,0
+2015_APL_106_142601,fig1,https://arxiv.org/e-print/1504.01937,fig1.eps,af8aacdba8d2911bc0d832b3bc6ef2f3c84dcf80b8d5316f51d5dae271d0af3b,1,from the EPS file,3
+2015_APL_106_142601,fig2,https://arxiv.org/e-print/1504.01937,fig2.eps,d57e7acea72a798b180189a615d0c6d6ccbc68ace1cc563ff3420e473c4894f7,9,from the EPS file,1
+2015_APL_106_142601,fig3,https://arxiv.org/e-print/1504.01937,fig3.eps,dec516c568c9be871087fdc1130a136be891420a32c789f343dd949a71d5817d,38,from the EPS file,0
+2017_SciRep_7_13740,fig1,https://arxiv.org/e-print/1710.02554,fig1.eps,d3e70fa8d61d0f94263f3cd7fdc524cbc810ff5bea38986d4b1473075f92fbd7,4,converted through PDF and SVG,15
+2017_SciRep_7_13740,fig2,https://arxiv.org/e-print/1710.02554,fig2.eps,961f0d9e1ce86136fd05092e5753c1a2161cba4361a205f4b9ae72df50d6e70d,11,from the EPS file,1
+2017_SciRep_7_13740,fig3,https://arxiv.org/e-print/1710.02554,fig3.eps,5be9718d4d0276e2942ee025aea062194c31d79705a87d7a876bd063ffd2a792,7,converted through PDF and SVG,0
+2017_SciRep_7_13740,fig4,https://arxiv.org/e-print/1710.02554,fig4.eps,2c54577a07d2029c822eab1d805b27ec0df1ba690b1f4c9e407a7112051d4648,10,converted through PDF and SVG,0
+2017_SciRep_7_13740,fig5,https://arxiv.org/e-print/1710.02554,fig5.eps,d96bfc132989268bffff1a59abbd09816619f17baf87bda9ef8de68e5c9d5317,7,from the EPS file,0
+2017_SciRep_7_13740,fig6,https://arxiv.org/e-print/1710.02554,fig6.eps,12e74b32cfae6ea2873d47204177bb6b705d806ebc6db59df5d505679e82d283,12,from the EPS file,9
+2017_SciRep_7_13740,fig7,https://arxiv.org/e-print/1710.02554,fig7.eps,af744ad3cd715b51b9ca2d7154a7cf65fa3de72d6a57ee464b372a3d7532e9fd,28,from the EPS file,0
+2017_SciRep_7_13740,fig8,https://arxiv.org/e-print/1710.02554,fig8.eps,fbb782e6fe1edfdb0ab6de6ea627efa8cf6d6def1c8b95446bd5752702648539,17,from the EPS file,1
+2018_APL_112_152601,fig1,https://arxiv.org/e-print/1804.00856,fig1.eps,5c262fe36d602c9f83abe64dc6ceb506e869dc0cd848b2d9658128d297866512,0,converted through PDF and SVG,18
+2018_APL_112_152601,fig2,https://arxiv.org/e-print/1804.00856,fig2.eps,3af7a9b74c2214f9b6ea01eaa05de60143075f7c0f923296c51a41c380d1210b,13,from the EPS file,0
+2018_APL_112_152601,fig3,https://arxiv.org/e-print/1804.00856,fig3.eps,bdafc1f2a5091d8d3da6f836c8b919c172b18e9d3e944eb2ebfba2a0af89fc58,4,from the EPS file,0
+2018_APL_112_152601,fig4,https://arxiv.org/e-print/1804.00856,fig4.eps,fb972a1ea8f1b211b06d30806848e0bb6d43e5de6cd2e993f0c408cbdec1e248,4,from the EPS file,0
+2018_pssRRL_13_1800223,fig1,https://arxiv.org/e-print/1805.10882,fig1.eps,e9f32f41853ca5a744d032b96f832721af7484ec0d102b31231c7cdb6bd21a42,1,converted through PDF and SVG,16
+2018_pssRRL_13_1800223,fig2,https://arxiv.org/e-print/1805.10882,fig2.eps,4ff1a9c2259939a0560f3b48086702c382c9b8b45e313d98700b92e142b01b31,72,from the EPS file,0
+2018_pssRRL_13_1800223,fig3,https://arxiv.org/e-print/1805.10882,fig3.eps,6ea3ffe54c0c2cb4aad49d638b03db9075a57e102bd8564ed5255b138ade2786,8,from the EPS file,0
+2019_PRApplied_11_054064,fig1,https://arxiv.org/e-print/1902.03761,fig1.eps,6bf9e813da7bb484ca8e5da796438b2cf2fdc3c1f385fcdbd4295e39d0d00e16,0,converted through PDF and SVG,6
+2019_PRApplied_11_054064,fig2,https://arxiv.org/e-print/1902.03761,fig2.eps,8eab69c83dde6aabd8be975262daf1c8ad6d6982ae9bec1acf97dbd279fdbb86,25,from the EPS file,0
+2019_PRApplied_11_054064,fig3,https://arxiv.org/e-print/1902.03761,fig3.eps,d181cdbbf4754ad5a9059871b3de3569c4921aa3f06d07b37d776eaa7e8cdc4a,74,from the EPS file,0
+2019_PRApplied_11_054064,fig4,https://arxiv.org/e-print/1902.03761,fig4.eps,184355a18c864b49ff85018957b681912d749ca8c7d7f59257145da96289b7b3,8,from the EPS file,0
+2020_PRApplied_13_024012,fig1,https://arxiv.org/e-print/2001.06625,fig1.eps,66a135246cf3ba0b317ddc61bb1d71476ecdb7288c5cb8061bd75ea8b1117b00,5,converted through PDF and SVG,5
+2020_PRApplied_13_024012,fig2,https://arxiv.org/e-print/2001.06625,fig2.eps,b32a2d82b76012ec8defb5c519855dde16db475c3d0000a848a798dafdb79c6a,29,from the EPS file,0
+2020_PRApplied_13_024012,fig3,https://arxiv.org/e-print/2001.06625,fig3.eps,7148afd0f77a41d59cd284a1bb12dee32fe746f0e313c2741e366f1f02825ca4,0,converted through PDF and SVG,2
+2020_PRApplied_13_024012,fig4,https://arxiv.org/e-print/2001.06625,fig4.eps,be2be051ef9d64a78ce830ce6244521b10e1f00c2d82a99b097585a65f339719,0,converted through PDF and SVG,1
+2020_PRApplied_13_024012,fig5,https://arxiv.org/e-print/2001.06625,fig5.eps,63cdc4f30433614df8009a60ab6f6cbde801d71113cf4b9d234c635ee7f113b7,3,from the EPS file,0
+2020_NatCommun_11_3291,fig1,https://arxiv.org/e-print/2002.08403,fig1.eps,db24b95d609ee2273839c673da4f9fd00fd071feacdd1ff6bf53e3cb077e53f1,0,converted through PDF and SVG,2
+2020_NatCommun_11_3291,fig2,https://arxiv.org/e-print/2002.08403,fig2.eps,1404e5a729fb3f70589c46bcbbb937a12f77c8102e7474dd590e8949f3cbbfa3,42,from the EPS file,0
+2020_NatCommun_11_3291,fig3,https://arxiv.org/e-print/2002.08403,fig3.eps,9d4fa59f86955083c0b96ec890b38b418ead39aa38e67061f13fcd45916423f0,21,from the EPS file,0
+2020_NatCommun_11_3291,fig4,https://arxiv.org/e-print/2002.08403,fig4.eps,8bf183f7aaecaec4b8124205a779744145401b3c601e1d7d6d948ea757292807,0,converted through PDF and SVG,2
+2020_NatCommun_11_3291,fig5,https://arxiv.org/e-print/2002.08403,fig5.eps,61a7f5f2da7d2ae1897345134f5f7d2081670e8f389b66d75f2418fe4307d9de,0,converted through PDF and SVG,2
+2020_NatCommun_11_3291,fig6,https://arxiv.org/e-print/2002.08403,fig6.eps,b34b21384b1626d9e622d0555b0e8d030d25f3083a732585483430335077f9dc,21,from the EPS file,0
+2020_NatCommun_11_3291,figS,https://arxiv.org/e-print/2002.08403,figSuppl.eps,c3baace5e307d9ba3ba59f6dae6cd79407eed0dbee5e5a9d1fc76b6fc3693ff3,4,from the EPS file,0
+2020_NatCommun_11_3291,journal_p3,https://doi.org/10.1038/s41467-020-16987-y,"journal PDF, page 3",16e5471723d54921d4c8bca839714216f90341591fd21f16e41616aa02a0f200,1,converted through PDF and SVG,1
+2020_NatCommun_11_3291,journal_p4,https://doi.org/10.1038/s41467-020-16987-y,"journal PDF, page 4",16e5471723d54921d4c8bca839714216f90341591fd21f16e41616aa02a0f200,27,converted through PDF and SVG,1
+2020_NatCommun_11_3291,journal_p8,https://doi.org/10.1038/s41467-020-16987-y,"journal PDF, page 8",16e5471723d54921d4c8bca839714216f90341591fd21f16e41616aa02a0f200,17,converted through PDF and SVG,0
+2022_PRB_105_214507,fig1,https://arxiv.org/e-print/2204.06467,fig1.eps,6d4e97b19646cdc77a5fa3f176d5e232949e4ea785dfb75725ea46a4b0580546,0,converted through PDF and SVG,1
+2022_PRB_105_214507,fig2,https://arxiv.org/e-print/2204.06467,fig2.eps,8281d2d028ac02997937a21e18062c245f26d2929177da8ba1e9664d31d1dd6a,1,converted through PDF and SVG,1
+2022_PRB_105_214507,fig3,https://arxiv.org/e-print/2204.06467,fig3.eps,6b08e32431440e6eeb04f6c7273449c2a41b66821de12def3c67c9012fa8a310,0,converted through PDF and SVG,2
+2022_PRB_105_214507,fig4,https://arxiv.org/e-print/2204.06467,fig4.eps,3c7e26bb0bbf12d6a3553fafaee56bd68db919945c6c05bf0b1b0740e0a7ff61,0,converted through PDF and SVG,3
+2022_PRB_105_214507,fig5,https://arxiv.org/e-print/2204.06467,fig5.eps,cf2cdfd35dacc2b575af356f78170b92253e893bb3c7e2692fde39201387c94a,1,from the EPS file,0
+2022_PRB_105_214507,fig6,https://arxiv.org/e-print/2204.06467,fig6.eps,3df1d5ffe0d0ac0c44a35cb3970c0e4b2dc57ea83b5604926684307e7dec4fae,12,from the EPS file,0
