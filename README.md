@@ -52,7 +52,7 @@ Curves can be read in this way only from vector images. The following figures ar
 
 Each curve file has two columns, `x_pt` and `y_pt`: the horizontal and vertical position on the page in units of 1/72 inch, with y upward. The rows are in the order in which the figure was drawn. The test for random numbers does not need axis units. To convert to units, use the tick marks in `<figure>_ticks.csv` and the printed numbers in `<figure>_labels.csv`. The files are named by kind (`line` or `markers`). Some figures draw the same data as a line and as markers, or draw an outline on top of a symbol. Such repeats are noted in `data/curve_index.csv`. A few files hold arrows, guides to the eye, legend symbols or printed characters.
 
-Coordinates come directly from the EPS file where possible. For the other figures, the file was converted to SVG first. `data/source_files.csv` states which. It also gives a SHA-256 checksum for each file, which identifies the exact version that was read.
+Coordinates come directly from the EPS file where possible. For the other figures, the file was converted to SVG first. `data/source_files.csv` states which. It also gives a SHA-256 checksum for each file, which identifies the exact version that was read. To check a downloaded file, compare the output of `sha256sum FILE` (Linux) or `shasum -a 256 FILE` (Mac) with the value in the table.
 
 In `data/affected_curves.csv`, `first_row` is the row of the curve file at which the match begins, and `origin_numbers` gives the first and last position in Origin's sequence, counted from 1. Several ranges mean that the curve contains the sum of them, or, where points are missing, that they follow each other along the curve. `correlation` compares the noise of the curve with the random numbers. Where points are missing from the figure file, the curve is compared in sections of 40 points. `correlation` is then the median over the sections that match, and `sections_matched` gives their number.
 
@@ -80,6 +80,6 @@ The code is under the MIT license. The report, the extracted data and the tables
 
 The details of published figures in `data/published_panels/` and `report/figures/nc2020_fig4.png`, and the Source Data file in `data/deposited/`, come from the papers cited in the report and remain under their original terms. The figures and Source Data of Nat. Commun. 11, 3291, Sci. Rep. 7, 13740 and Phys. Rev. B 105, 214507 are under CC BY 4.0.
 
-This work was inspired by [Project Blacklight](https://blacklight.science).
+This work was inspired by [Blacklight](https://blacklight.science) (blacklight.science) and its article ["Hundreds of papers report randomly generated numbers as data"](https://blacklight.science/posts/papers-report-rng-data/) (December 10, 2026).
 
 Claude (Anthropic) was used, under the author's direction, to write the code, read the curves, carry out the comparisons, make the plots and draft the text.
