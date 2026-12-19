@@ -54,7 +54,7 @@ ax[1].plot(x, d['g'], 'o', ms=3.4, color='C1', alpha=.6, mec='none', label='afte
 ax[1].legend(fontsize=7, frameon=False, loc='lower left', bbox_to_anchor=(0, 0), handlelength=1.2, handletextpad=.4)
 for q in ax[:2]: q.set_ylim(-2.2, 6.6)
 ax[2].plot(x, u, '-', lw=.6, color='.65'); ax[2].plot(x, d['g'] - d['f'], '-', lw=1, color='C0'); ax[2].set_ylim(-.13, .24); ax[2].set_title('(c) enlarged', loc='left')
-ax[2].text(.03, .97, 'the random numbers subtracted', transform=ax[2].transAxes, fontsize=7, color='.4', va='top'); ax[2].text(.03, .88, '(b): points minus formula', transform=ax[2].transAxes, fontsize=7, color='C0', va='top')
+ax[2].text(.03, .97, 'gray: Origin random numbers', transform=ax[2].transAxes, fontsize=7, color='.4', va='top'); ax[2].text(.03, .88, '(b): points minus formula', transform=ax[2].transAxes, fontsize=7, color='C0', va='top')
 for q in ax: q.set_xlabel('frequency (GHz)'); q.set_ylabel('insertion loss (dB)')
 fig.tight_layout(w_pad=1); save(fig, 'f9_boltz')
 

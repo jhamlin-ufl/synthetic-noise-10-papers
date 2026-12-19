@@ -1,5 +1,5 @@
 {
-  "title": "Synthetic noise from Origin's random-number generator in the data of ten papers, 2014–2022",
+  "title": "Synthetic noise from Origin's random-number generator in the data of seventeen papers, 2014–2025",
   "upload_type": "dataset",
   "creators": [
     {
@@ -8,8 +8,8 @@
       "orcid": "0000-0002-8685-153X"
     }
   ],
-  "description": "<p>Report, extracted data and code. In ten papers published between 2014 and 2022, the noise on some of the curves presented as measured matches the output of uniform(), the random-number function of the plotting program Origin. The report describes the matches. The data and code allow the matches, the fits and the plots to be recomputed.</p>",
+  "description": "<p>Report, extracted data and code. In seventeen papers published between 2014 and 2025, noise on some of the curves presented as measured matches the output of uniform(), the random-number function of the plotting program Origin. The report describes the matches. The data and code allow every match to be recomputed.</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "notes": "The report and the extracted data are licensed under CC BY 4.0 and the code under the MIT License. Details of published figures and the journal's Source Data file remain under their original terms. See LICENSE and README.md."
+  "notes": "The report and the extracted data are licensed under CC BY 4.0 and the code under the MIT License. Details of published figures and the deposited data files remain under their original terms. See LICENSE and README.md."
 }

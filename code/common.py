@@ -14,15 +14,17 @@ from matplotlib.patches import Rectangle, ConnectionPatch
 from scipy.signal import savgol_filter, fftconvolve
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA, FIG, RESULTS = ROOT / 'data', ROOT / 'report' / 'figures', ROOT / 'results'
+DATA, RESULTS = ROOT / 'data', ROOT / 'results'
+FIG = RESULTS / 'figures'                   # recomputed figures; the report itself uses the files in report/figures
 FW = 6.5                                    # text width of the report, inches
 plt.rcParams.update({'font.size': 9.5, 'axes.labelsize': 9.5, 'axes.titlesize': 9.5, 'xtick.labelsize': 8.5,
                      'ytick.labelsize': 8.5, 'legend.fontsize': 8.5, 'figure.dpi': 150, 'savefig.bbox': 'tight',
                      'pdf.fonttype': 42, 'axes.spines.top': False, 'axes.spines.right': False, 'lines.linewidth': 1.0,
                      'axes.prop_cycle': matplotlib.cycler(color=['#0077BB', '#EE7733', '#009988', '#CC3311', '#33BBEE', '#EE3377', '#BBBBBB'])})
 
-U = np.concatenate([np.loadtxt(DATA / 'origin' / f, delimiter=',', skiprows=1)[:, 1]          # 60,000 numbers: S1 and the next 10,000
-                    for f in ('S1_origin_uniform_first50000.csv', 'origin_uniform_50001_60000.csv')])
+from origin_random import uniform
+U = uniform(1_100_000)                      # calculated; origin_random.py checks the first 60,000 against the numbers saved from Origin
+DERIV = np.r_[0, U[2:] - U[:-2], 0]         # DERIV[i] = U[i+1] - U[i-1]: the derivative of the sequence (APL 2021)
 
 
 def lres(v):
@@ -40,13 +42,31 @@ def read_points(file):
     return p[:, 0], p[:, 1]
 
 
+def white(v):
+    """Residual divided by its local scatter (median over 101 points) and limited to 4: for spectra whose noise size changes (Nat Commun 2018)."""
+    from scipy.ndimage import median_filter
+    e = lres(v)[3:-3]
+    s = np.maximum(1.4826 * median_filter(np.abs(e), 101, mode='nearest'), 1e-3)
+    return np.clip(e / s, -4, 4)
+
+
 class Curve:
-    """One row of data/affected_curves.csv with its points."""
+    """One row of data/affected_curves.csv with its points.
+    Rows whose file is below data/points/ give, for every point, the position of its Origin number (columns position, position_2, ...);
+    there the column numbers says whether the numbers themselves or their derivative are used."""
     def __init__(self, q):
         self.id, self.paper, self.panel, self.label = q['id'], q['paper'], q['panel'], q['curve']
-        i = int(q['first_row']) - 1
-        x, y = read_points(q['files'])
-        self.x, self.y = x[i:i + int(q['points'])], y[i:i + int(q['points'])]
+        self.numbers, self.method = q.get('numbers') or 'every number', q.get('method') or 'residual'
+        self.positions = None
+        if q['files'].startswith('points/'):
+            d = np.genfromtxt(DATA / q['files'], delimiter=',', names=True)
+            self.x, self.y = d['x'], d['y']
+            self.positions = [d[n].astype(int) for n in d.dtype.names if n.startswith('position')]
+            self.used = d['used'].astype(bool) if 'used' in d.dtype.names else None
+        else:
+            i = int(q['first_row']) - 1
+            x, y = read_points(q['files'])
+            self.x, self.y = x[i:i + int(q['points'])], y[i:i + int(q['points'])]
         self.stretches = [tuple(int(v) for v in s.split('-')) for s in q['origin_numbers'].split('; ')]
         self.smoothed, self.gaps, self.row = q['smoothed_over_5'], q['points_missing_in_figure'] == 'yes', q
 
@@ -69,6 +89,29 @@ def align(y, start, smoothed=False, search=0):
         if best is None or abs(r) > abs(best[0]):
             best = r, s, np.dot(ry, ru) / np.dot(ru, ru)
     return best
+
+
+def fit_positions(c):
+    """For rows with positions per point: least-squares fit of the residual of the curve by the residuals of its Origin numbers
+    (points more than 4 robust standard deviations from the fit are left out, five rounds). Returns r."""
+    V = DERIV if c.numbers == 'derivative' else U
+    cols = [lres(V[p - 1])[3:-3] for p in c.positions]
+    if c.method == 'scaled residual':
+        u = cols[0]
+        return np.corrcoef(white(c.y), u)[0, 1]
+    e = lres(c.y)[3:-3]
+    X = np.c_[tuple(cols)]
+    if c.used is not None:
+        ok = np.array([c.used[i:i + 7].all() for i in range(len(c.y) - 6)])
+        e, X = e[ok], X[ok]
+        q = np.linalg.lstsq(X, e - e.mean(), rcond=None)[0]
+        return np.corrcoef(X @ q, e)[0, 1]
+    w = np.ones(len(e), bool)
+    for _ in range(5):
+        q = np.linalg.lstsq(X[w], e[w], rcond=None)[0]
+        r = e - X @ q
+        w = np.abs(r) < 4 * 1.4826 * np.median(np.abs(r)) + 1e-9
+    return np.corrcoef(X @ q, e)[0, 1]
 
 
 def fit_stretches(c):

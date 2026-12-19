@@ -11,7 +11,9 @@ with open(RESULTS / 'correlations.csv', 'w', newline='') as fh:
     w = csv.writer(fh); w.writerow(['id', 'correlation', 'listed', 'windows matched', 'windows'])
     for c in CURVES.values():
         listed = float(c.row['correlation'])
-        if c.gaps:
+        if c.positions is not None:
+            r, info = fit_positions(c), ('', '')
+        elif c.gaps:
             q = windows(c); hit = [abs(t[0]) for t in q if abs(t[0]) > .8]; r, info = np.median(hit) if hit else 0, (len(hit), len(q))
         else:
             r, info = fit_stretches(c)[3], ('', '')

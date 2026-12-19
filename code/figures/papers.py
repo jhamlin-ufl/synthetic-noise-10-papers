@@ -52,7 +52,7 @@ def before_after():
     for i, c in enumerate(G):
         r, s, a = align(c.y, c.stretches[0][0]); col = plt.cm.viridis(i / (len(G) - 1) * .85)
         ax[0].plot(*breaks(c.x, c.y), '-', lw=.6, color=col); ax[1].plot(*breaks(c.x, c.y - a * (U[s:s + len(c.y)] - .5)), '-', lw=.8, color=col)
-    for q, t in zip(ax, ('(a) as published', '(b) Origin random numbers subtracted')):
+    for q, t in zip(ax, ('(a) as published', '(b) after subtracting the Origin random numbers')):
         q.set_title(t, loc='left'); q.set_xlabel('current'); q.set_yticks([]); q.spines['left'].set_visible(False)
     fig.tight_layout(); save(fig, 'w_pra2019')
 

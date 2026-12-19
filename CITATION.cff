@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these data or this code, please cite the report."
-title: "Synthetic noise from Origin's random-number generator in the data of ten papers, 2014-2022"
+title: "Synthetic noise from Origin's random-number generator in the data of seventeen papers, 2014-2025"
 type: dataset
-version: v1.0.2
+version: v2.0.0
 doi: 10.5281/zenodo.25250593
 repository-code: "https://github.com/jhamlin-ufl/synthetic-noise-10-papers"
 authors:
   - family-names: Hamlin
     given-names: James
     affiliation: "Department of Physics, University of Florida"
-date-released: 2026-12-16
+date-released: 2026-12-18

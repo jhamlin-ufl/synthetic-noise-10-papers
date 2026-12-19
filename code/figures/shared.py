@@ -42,7 +42,7 @@ a0.plot(np.arange(1, 41), U[:40], 'o-', ms=2.5, lw=.6, color='k'); a0.set_xlabel
 x = np.linspace(0, 10, 120); sm = 1 / (1 + np.exp(-(x - 5) * 1.4)); toy = sm + .05 * U[1000:1120]
 a1.plot(x, toy, '.', ms=3, color='k'); a1.plot(x, sm + .025, '-', color='C0', lw=1); a1.set_xlabel('x'); a1.set_title('(b) added to a smooth curve', loc='left')
 a2.plot(x, toy - .05 * U[1000:1120], '-', color='C0', lw=1.4); a2.plot(x, toy + .25, '.', ms=2.5, color='.55')
-a2.text(.2, 1.17, 'noisy', fontsize=8.5, color='.4'); a2.text(5.3, .3, 'random numbers\nsubtracted', fontsize=8.5, color='C0'); a2.set_xlabel('x'); a2.set_title('(c) subtracted again', loc='left')
+a2.text(.2, 1.17, 'noisy', fontsize=8.5, color='.4'); a2.text(5.3, .3, 'after subtracting\nthe random numbers', fontsize=8.5, color='C0'); a2.set_xlabel('x'); a2.set_title('(c) subtracted again', loc='left')
 fig.tight_layout(w_pad=1); save(fig, 'f3_generator')
 
 # ---- how the residual is made
