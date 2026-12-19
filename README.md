@@ -41,8 +41,9 @@ The correlation of the two columns is 0.994, with nothing subtracted or smoothed
 | `data/source_files.csv` | the figure files that were read, with links and SHA-256 checksums |
 | `data/deposited/` | the Source Data file of Nat. Commun. 11, 3291 (2020), and five files of the data set of Nat. Nanotechnol. 20, 1764 (2025), [doi:10.17632/7hy5n477tj.1](https://doi.org/10.17632/7hy5n477tj.1) |
 | `data/origin/` | random numbers generated with Origin 2019b: file S1 of the report (the first 50,000) and the next 10,000. The code calculates the numbers it needs with `code/origin_random.py`, which agrees with these files. Positions 627,001 to 642,000, used for Nat. Nanotechnol. 20, 1764 (2025), are also given as a file |
-| `code/` | the analysis and the figures. `origin_random.py` calculates Origin's random numbers, `check_curves.py` tests every curve in file S2, and `nat_nanotechnol.py` and `acs_ami.py` hold the analysis of two of the papers added in version 2.0 |
-| `results/` | output of the code: correlations, fit parameters and the recomputed figures |
+| `code/` | the analysis and the figures. `origin_random.py` calculates Origin's random numbers, `check_curves.py` tests every curve in file S2, `nat_nanotechnol.py` and `acs_ami.py` hold the analysis of two of the papers added in version 2.0, `fits/` holds the fits, and `figures/` draws every figure of the report |
+| `results/` | output of the code: correlations, fit parameters and check plots |
+| `data/figure_inputs/` | inputs of the report figures that are not in `data/papers/` or `data/points/`: the matched curves of the first ten papers in axis units, and for the papers added in version 2.0 the curves as read and cleaned, the positions of their random numbers and the stored fits |
 | `data/published_panels/` | details of the published figures, shown in the report beside the curves read from them |
 
 ## All curves are included, not only the affected ones
@@ -86,7 +87,7 @@ pip install -r requirements.txt
 ./make_all.sh
 ```
 
-This takes a few minutes. `code/check_curves.py` alone recomputes the correlation of every affected curve with the random numbers and compares it with `data/affected_curves.csv`. The scripts in `code/figures/` draw the figures again into `results/figures/`. For the papers added in version 2.0, `code/figures/points.py` draws the curves of `data/points/` with their random numbers. The report is built from the copies of its figures in `report/figures/`.
+This takes a few minutes. `code/check_curves.py` alone recomputes the correlation of every affected curve with the random numbers and compares it with `data/affected_curves.csv`. The scripts in `code/figures/` draw every figure of the report into `report/figures/`, from which the report is built. For the papers added in version 2.0, `code/figures/points.py` also draws the curves of `data/points/` with their random numbers into `results/figures/`.
 
 ## License and credits
 

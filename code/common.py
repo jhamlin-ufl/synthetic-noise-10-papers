@@ -15,7 +15,7 @@ from scipy.signal import savgol_filter, fftconvolve
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, RESULTS = ROOT / 'data', ROOT / 'results'
-FIG = RESULTS / 'figures'                   # recomputed figures; the report itself uses the files in report/figures
+FIG = ROOT / 'report' / 'figures'
 FW = 6.5                                    # text width of the report, inches
 plt.rcParams.update({'font.size': 9.5, 'axes.labelsize': 9.5, 'axes.titlesize': 9.5, 'xtick.labelsize': 8.5,
                      'ytick.labelsize': 8.5, 'legend.fontsize': 8.5, 'figure.dpi': 150, 'savefig.bbox': 'tight',
@@ -184,7 +184,7 @@ def decomp(ax, x, y, sub, clean, sublabel, toplabel='published'):
     for v, lab, c, sty in ((y, toplabel, '0.3', 'o-'), (sub, sublabel, 'C3', 'o-'), (clean, 'difference (smooth)', 'C0', '-')):
         off = top - gap - v.max()
         ax.plot(x, v + off, sty, ms=2.4, lw=.5 if sty == 'o-' else 1.6, color=c)
-        ax.text(x.min(), top - 0.12 * gap, lab, va='top', ha='left', fontsize=7.2, color=c)
+        ax.text(x.min(), top - 0.12 * gap, lab, va='top', ha='left', fontsize=8 if len(lab) < 34 else 6.8, color=c)
         yl.append(off + v.mean()); top = off + v.min()
     xl = x.min() - 0.03 * np.ptp(x)
     ax.text(xl, (yl[0] + yl[1]) / 2, '−', ha='right', va='center', fontsize=13)

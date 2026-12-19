@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from common import *
 from PIL import Image
-from nat_nanotechnol import FIELDS, voltage, scale, formula, microwave, mw_formula, U
+from nat_nanotechnol import FIELDS, voltage, column, scale, formula, microwave, mw_formula, U
 
 
 def save(fig, name): fig.savefig(FIG / (name + '.pdf')); plt.close(fig)
@@ -38,7 +38,7 @@ def crop():
     fig=plt.figure(figsize=(FW,5.7)); gs=fig.add_gridspec(2,2,height_ratios=[1.12,1],hspace=.2,wspace=.2); a=fig.add_subplot(gs[0,:]); a.imshow(im,interpolation='lanczos'); a.axis('off'); a.set_title('(a) published Fig. 2(a) and (b)',loc='left'); cm=plt.get_cmap('rainbow')
     for j,(s,xl,yl,t) in enumerate((('2a',(32,43.5),(2,4.05),'(b) deposited data, bare Nb-C'),('2b',(37,49.5),(2.25,4.05),'(c) deposited data, Nb-C with Co-Fe'))):
         b=fig.add_subplot(gs[1,j])
-        for i in range(12): I,v,u=voltage(s[1],i); b.plot(I,v,'o-',c=cm(i/11),ms=2,lw=.5)
+        for i in range(12): I,v=column(s[1],i); b.plot(I,v,'o-',c=cm(i/11),ms=2,lw=.5)
         b.set_xlim(xl); b.set_ylim(yl); b.set_xlabel('$I$ (µA)'); b.set_title(t,loc='left'); b.set_ylabel('$V$ (mV)') if j==0 else None
     save(fig,'c_nnano2025')
 one(); both(); mw(); crop()

@@ -51,6 +51,13 @@ def voltage(panel, i):
     return I[:n], V[:n], U[p - 1:p - 1 + n]
 
 
+def column(panel, i):
+    """I (uA) and V (mV) of one curve as plotted in the report, up to and including the last point before the jump."""
+    t = table('fig2' + panel); V = t[:, i + 1]; ok = np.isfinite(V); I, V = t[ok, 0], V[ok]
+    jump = np.flatnonzero(np.diff(V) > 0.1); n = jump[0] + 1 if len(jump) else len(V)
+    return I[:n], V[:n]
+
+
 def microwave():
     """Second scans of the file for Fig. 3(b): field -> f (GHz), signal."""
     L = [l.split('\t') for l in next(DEP.glob('fig3b*')).read_text(encoding='latin-1').splitlines()[1:]]
