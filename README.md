@@ -1,5 +1,7 @@
 # Synthetic noise in the data of ~~ten~~ 17 papers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25250593.svg)](https://doi.org/10.5281/zenodo.25250593)
+
 This repository holds the data and code behind the report *Synthetic noise from Origin's random-number generator in the data of seventeen papers, 2014–2025* by James Hamlin, Department of Physics, University of Florida. The report is in [`report/report.pdf`](report/report.pdf).
 
 In the seventeen papers, noise on some of the curves presented as measured matches the output of `uniform()`, the random-number function of the plotting program Origin. With the files here, the matches, the fits and the plots in the report can be recomputed.
